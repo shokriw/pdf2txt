@@ -18,12 +18,6 @@ PyPDF2 returns Arabic in logical order. `arabic-reshaper` rebuilds the letter fo
 - arabic-reshaper
 - python-bidi
 
-## Screenshot
-
-<!-- Run the tool on a short Arabic PDF you wrote, then save the crop here. -->
-
-![Arabic text written to the output file](docs/arabic-output.png)
-
 ## Installation
 
 ```bash
